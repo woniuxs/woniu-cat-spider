@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: woniu-cat-spider
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    healthCheckPath: /check
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: MINI_MIRROR
+        value: "0"
